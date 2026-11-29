@@ -23,23 +23,23 @@
 <!--START_SECTION:wakaweekly-->
 
 ```text
-From: 20 November 2026 - To: 27 November 2026
+From: 21 November 2026 - To: 28 November 2026
 
-Total Time: 33 hrs 4 mins
+Total Time: 23 hrs 52 mins
 
 💻 Languages:
-Other              25 hrs 14 mins       ||||||||||--------------   43.28 %
-TypeScript         19 hrs 52 mins       ||||||||----------------   34.08 %
-YAML               3 hrs 2 mins         |-----------------------   05.21 %
-Markdown           2 hrs 57 mins        |-----------------------   05.09 %
-JSON               1 hr 55 mins         |-----------------------   03.30 %
-jsonc              1 hr 46 mins         |-----------------------   03.05 %
+Other              21 hrs 15 mins       |||||||||||-------------   47.10 %
+TypeScript         13 hrs 48 mins       |||||||-----------------   30.59 %
+Markdown           2 hrs 55 mins        ||----------------------   06.50 %
+JSON               1 hr 47 mins         |-----------------------   03.98 %
+YAML               1 hr 31 mins         |-----------------------   03.39 %
+PHP                1 hr 29 mins         |-----------------------   03.31 %
 
 🛠️ Tools & Editors:
-Zed                58 hrs 18 mins       ||||||||||||||||||||||||   100.00 %
+Zed                45 hrs 8 mins        ||||||||||||||||||||||||   100.00 %
 
 🖥️ Operating Systems:
-WSL                58 hrs 18 mins       ||||||||||||||||||||||||   100.00 %
+WSL                45 hrs 8 mins        ||||||||||||||||||||||||   100.00 %
 
 🤖 AI Coding Metrics:
 AI Additions:       2,652 lines (96.54 %)
@@ -59,33 +59,33 @@ GPT                2,652 lines          ||||||||||||||||||||||||   100.00 %
 <!--START_SECTION:wakamonthly-->
 
 ```text
-From: 27 October 2026 - To: 26 November 2026
+From: 28 October 2026 - To: 27 November 2026
 
-Total Time: 195 hrs 8 mins
+Total Time: 192 hrs 34 mins
 
 💻 Languages:
-TypeScript         98 hrs 5 mins        |||||||||---------------   36.57 %
-Other              73 hrs 5 mins        |||||||-----------------   27.25 %
-Go                 18 hrs 40 mins       ||----------------------   06.96 %
-Svelte             18 hrs 18 mins       ||----------------------   06.83 %
-Markdown           15 hrs 12 mins       |-----------------------   05.67 %
-YAML               10 hrs 28 mins       |-----------------------   03.90 %
+TypeScript         97 hrs 1 min         |||||||||---------------   36.48 %
+Other              73 hrs 22 mins       |||||||-----------------   27.59 %
+Go                 18 hrs 40 mins       ||----------------------   07.02 %
+Svelte             18 hrs 10 mins       ||----------------------   06.83 %
+Markdown           14 hrs 1 min         |-----------------------   05.27 %
+YAML               10 hrs 32 mins       |-----------------------   03.97 %
 
 🛠️ Tools & Editors:
-Zed                241 hrs 49 mins      ||||||||||||||||||||||--   90.15 %
-Antigravity        26 hrs 4 mins        ||----------------------   09.72 %
+Zed                239 hrs 32 mins      ||||||||||||||||||||||--   90.07 %
+Antigravity        26 hrs 4 mins        ||----------------------   09.80 %
 OpenCode           20 mins              ------------------------   00.13 %
 
 🖥️ Operating Systems:
-WSL                268 hrs 14 mins      ||||||||||||||||||||||||   100.00 %
+WSL                265 hrs 56 mins      ||||||||||||||||||||||||   100.00 %
 
 🤖 AI Coding Metrics:
-AI Additions:       53,513 lines (94.21 %)
-Human Additions:    3,286 lines (05.79 %)
+AI Additions:       50,264 lines (93.87 %)
+Human Additions:    3,285 lines (06.13 %)
 
 Top AI Models:
-GPT                33,287 lines         |||||||||||||||---------   63.74 %
-Gemini             18,927 lines         |||||||||---------------   36.25 %
+GPT                30,065 lines         |||||||||||||||---------   61.36 %
+Gemini             18,927 lines         |||||||||---------------   38.63 %
 Zed                5 lines              ------------------------   00.01 %
 ```
 
@@ -99,7 +99,7 @@ Zed                5 lines              ------------------------   00.01 %
 <!--START_SECTION:wakaalltime-->
 
 ```text
-From: 06 June 2023 - To: 27 November 2026
+From: 06 June 2023 - To: 28 November 2026
 
 Total Time: 2,535 hrs 31 mins
 
@@ -145,8 +145,8 @@ Spark              24,974 lines         |||---------------------   11.44 %
 
 ```text
 ⚡ Productivity:
-Consistency:        5 / 7 active days this week
-Daily Average:      5 hrs 30 mins / day (7 Days) • 2 hrs 52 mins / day (All Time)
+Consistency:        4 / 7 active days this week
+Daily Average:      4 hrs 46 mins / day (7 Days) • 2 hrs 52 mins / day (All Time)
 Best Day:           16 hrs 10 mins (2026-11-21)
 Total Coded:        2,535 hrs 31 mins
 
@@ -172,13 +172,13 @@ Spark              24,974 lines         |||---------------------   11.44 %
 <!--START_SECTION:wakaheatmap-->
 
 ```text
-22 Nov (Sun)    8 hrs 2 mins       ||||||||||||||----------
 23 Nov (Mon)    12 hrs 5 mins      |||||||||||||||||||||---
 24 Nov (Tue)    14 hrs 4 mins      ||||||||||||||||||||||||
 25 Nov (Wed)    9 hrs 7 mins       ||||||||||||||||--------
 26 Nov (Thu)    0 secs             ------------------------
 27 Nov (Fri)    1 hr 47 mins       |||---------------------
 28 Nov (Sat)    0 secs             ------------------------
+29 Nov (Sun)    0 secs             ------------------------
 ```
 
 <!--END_SECTION:wakaheatmap-->
