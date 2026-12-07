@@ -23,7 +23,7 @@
 <!--START_SECTION:wakaweekly-->
 
 ```text
-From: 28 November 2026 - To: 05 December 2026
+From: 29 November 2026 - To: 06 December 2026
 
 Total Time: 12 hrs 22 mins
 
@@ -59,33 +59,33 @@ GPT                1,731 lines          ||||||||||||||||||||||||   100.00 %
 <!--START_SECTION:wakamonthly-->
 
 ```text
-From: 04 November 2026 - To: 04 December 2026
+From: 05 November 2026 - To: 05 December 2026
 
-Total Time: 171 hrs 39 mins
+Total Time: 166 hrs 51 mins
 
 💻 Languages:
-TypeScript         87 hrs 36 mins       |||||||||---------------   35.97 %
-Other              71 hrs 56 mins       |||||||-----------------   29.53 %
-Svelte             16 hrs               ||----------------------   06.57 %
-Markdown           14 hrs 39 mins       |-----------------------   06.02 %
-PHP                10 hrs 22 mins       |-----------------------   04.26 %
-Go                 10 hrs 9 mins        |-----------------------   04.17 %
+TypeScript         84 hrs 30 mins       ||||||||----------------   35.40 %
+Other              71 hrs 50 mins       |||||||-----------------   30.10 %
+Svelte             15 hrs 50 mins       ||----------------------   06.64 %
+Markdown           13 hrs 53 mins       |-----------------------   05.82 %
+PHP                10 hrs 22 mins       |-----------------------   04.35 %
+Go                 10 hrs 9 mins        |-----------------------   04.25 %
 
 🛠️ Tools & Editors:
-Zed                217 hrs 31 mins      |||||||||||||||||||||---   89.30 %
-Antigravity        26 hrs 4 mins        |||---------------------   10.70 %
+Zed                213 hrs 17 mins      |||||||||||||||||||||---   89.36 %
+Antigravity        25 hrs 24 mins       |||---------------------   10.64 %
 
 🖥️ Operating Systems:
-WSL                243 hrs 35 mins      ||||||||||||||||||||||||   100.00 %
+WSL                238 hrs 41 mins      ||||||||||||||||||||||||   100.00 %
 
 🤖 AI Coding Metrics:
-AI Additions:       33,973 lines (96.51 %)
-Human Additions:    1,228 lines (03.49 %)
+AI Additions:       33,433 lines (96.99 %)
+Human Additions:    1,039 lines (03.01 %)
 
 Top AI Models:
-Gemini             17,135 lines         ||||||||||||------------   50.84 %
-GPT                16,561 lines         ||||||||||||------------   49.14 %
-Zed                5 lines              ------------------------   00.01 %
+Gemini             16,595 lines         ||||||||||||------------   50.04 %
+GPT                16,561 lines         ||||||||||||------------   49.94 %
+Zed                5 lines              ------------------------   00.02 %
 ```
 
 <!--END_SECTION:wakamonthly-->
@@ -98,7 +98,7 @@ Zed                5 lines              ------------------------   00.01 %
 <!--START_SECTION:wakaalltime-->
 
 ```text
-From: 06 June 2023 - To: 05 December 2026
+From: 06 June 2023 - To: 06 December 2026
 
 Total Time: 2,542 hrs 54 mins
 
@@ -144,7 +144,7 @@ Spark              24,974 lines         |||---------------------   11.40 %
 
 ```text
 ⚡ Productivity:
-Consistency:        6 / 7 active days this week
+Consistency:        7 / 7 active days this week
 Daily Average:      2 hrs 3 mins / day (7 Days) • 2 hrs 51 mins / day (All Time)
 Best Day:           16 hrs 10 mins (2026-11-21)
 Total Coded:        2,542 hrs 54 mins
@@ -171,13 +171,13 @@ Spark              24,974 lines         |||---------------------   11.40 %
 <!--START_SECTION:wakaheatmap-->
 
 ```text
-30 Nov (Mon)    4 hrs 41 mins      ||||||||||||||||||||||||
 01 Dec (Tue)    1 hr 55 mins       ||||||||||--------------
 02 Dec (Wed)    43 mins            ||||--------------------
-03 Dec (Thu)    3 hrs 46 mins      |||||||||||||||||||-----
-04 Dec (Fri)    3 hrs 45 mins      |||||||||||||||||||-----
-05 Dec (Sat)    0 secs             ------------------------
-06 Dec (Sun)    0 secs             ------------------------
+03 Dec (Thu)    3 hrs 46 mins      ||||||||||||||||||||----
+04 Dec (Fri)    3 hrs 45 mins      ||||||||||||||||||||----
+05 Dec (Sat)    3 hrs 51 mins      ||||||||||||||||||||----
+06 Dec (Sun)    4 hrs 32 mins      ||||||||||||||||||||||||
+07 Dec (Mon)    1 hr 13 mins       ||||||------------------
 ```
 
 <!--END_SECTION:wakaheatmap-->
