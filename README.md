@@ -59,32 +59,32 @@ GPT                1,353 lines          ||||||||||||||||||||||||   100.00 %
 <!--START_SECTION:wakamonthly-->
 
 ```text
-From: 06 November 2026 - To: 06 December 2026
+From: 07 November 2026 - To: 07 December 2026
 
-Total Time: 158 hrs 53 mins
+Total Time: 149 hrs 40 mins
 
 💻 Languages:
-TypeScript         81 hrs 23 mins       ||||||||----------------   34.83 %
-Other              74 hrs 46 mins       ||||||||----------------   32.00 %
-Svelte             14 hrs 32 mins       |-----------------------   06.22 %
-Markdown           13 hrs 48 mins       |-----------------------   05.91 %
-PHP                10 hrs 22 mins       |-----------------------   04.44 %
-YAML               9 hrs 40 mins        |-----------------------   04.14 %
+TypeScript         77 hrs 47 mins       ||||||||----------------   35.29 %
+Other              70 hrs 44 mins       ||||||||----------------   32.10 %
+Markdown           13 hrs 9 mins        |-----------------------   05.97 %
+Svelte             12 hrs 9 mins        |-----------------------   05.52 %
+PHP                10 hrs 22 mins       |-----------------------   04.71 %
+YAML               8 hrs 49 mins        |-----------------------   04.00 %
 
 🛠️ Tools & Editors:
-Zed                209 hrs 54 mins      ||||||||||||||||||||||--   89.83 %
-Antigravity        23 hrs 46 mins       ||----------------------   10.17 %
+Zed                202 hrs 46 mins      ||||||||||||||||||||||--   92.00 %
+Antigravity        17 hrs 38 mins       ||----------------------   08.00 %
 
 🖥️ Operating Systems:
-WSL                233 hrs 40 mins      ||||||||||||||||||||||||   100.00 %
+WSL                220 hrs 25 mins      ||||||||||||||||||||||||   100.00 %
 
 🤖 AI Coding Metrics:
-AI Additions:       25,841 lines (96.15 %)
-Human Additions:    1,035 lines (03.85 %)
+AI Additions:       25,719 lines (96.33 %)
+Human Additions:    979 lines (03.67 %)
 
 Top AI Models:
-GPT                16,561 lines         ||||||||||||||||--------   64.64 %
-Gemini             9,053 lines          ||||||||----------------   35.34 %
+GPT                16,561 lines         ||||||||||||||||--------   64.95 %
+Gemini             8,931 lines          ||||||||----------------   35.03 %
 Zed                5 lines              ------------------------   00.02 %
 ```
 
