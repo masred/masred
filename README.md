@@ -144,7 +144,7 @@ Spark              24,974 lines         |||---------------------   11.40 %
 
 ```text
 ⚡ Productivity:
-Consistency:        6 / 7 active days this week
+Consistency:        7 / 7 active days this week
 Daily Average:      1 hr 21 mins / day (7 Days) • 2 hrs 51 mins / day (All Time)
 Best Day:           16 hrs 10 mins (2026-11-21)
 Total Coded:        2,542 hrs 59 mins
@@ -176,8 +176,8 @@ Spark              24,974 lines         |||---------------------   11.40 %
 04 Dec (Fri)    3 hrs 45 mins      ||||||||||||||||||||----
 05 Dec (Sat)    3 hrs 51 mins      ||||||||||||||||||||----
 06 Dec (Sun)    4 hrs 32 mins      ||||||||||||||||||||||||
-07 Dec (Mon)    1 hr 13 mins       ||||||------------------
-08 Dec (Tue)    0 secs             ------------------------
+07 Dec (Mon)    1 hr 14 mins       |||||||-----------------
+08 Dec (Tue)    20 mins            ||----------------------
 ```
 
 <!--END_SECTION:wakaheatmap-->
