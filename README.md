@@ -23,35 +23,35 @@
 <!--START_SECTION:wakaweekly-->
 
 ```text
-From: 06 December 2026 - To: 13 December 2026
+From: 07 December 2026 - To: 14 December 2026
 
-Total Time: 2 hrs 35 mins
+Total Time: 3 hrs 21 mins
 
 💻 Languages:
-Other              11 hrs 58 mins       ||||||||||||||||||||----   82.16 %
-Svelte             44 mins              |-----------------------   05.15 %
-Go                 25 mins              |-----------------------   02.89 %
-properties         22 mins              |-----------------------   02.54 %
-JavaScript         20 mins              |-----------------------   02.29 %
-Rust               18 mins              ------------------------   02.07 %
+Other              9 hrs 12 mins        ||||||||||||||||||------   73.32 %
+TypeScript         1 hr 2 mins          ||----------------------   08.35 %
+Svelte             46 mins              |-----------------------   06.13 %
+Go                 25 mins              |-----------------------   03.36 %
+properties         22 mins              |-----------------------   02.95 %
+JavaScript         20 mins              |-----------------------   02.66 %
 
 🛠️ Tools & Editors:
-Antigravity CLI    7 hrs 23 mins        ||||||||||||------------   50.77 %
-Codex Vscode       4 hrs 49 mins        ||||||||----------------   33.15 %
-Zed                1 hr 34 mins         |||---------------------   10.81 %
-Opencode Cli       33 mins              |-----------------------   03.80 %
-OMP                9 mins               ------------------------   01.07 %
-Antigravity        3 mins               ------------------------   00.40 %
+Codex Vscode       6 hrs 58 mins        |||||||||||||-----------   55.56 %
+Antigravity CLI    4 hrs 40 mins        |||||||||---------------   37.20 %
+Opencode Cli       33 mins              |-----------------------   04.40 %
+OMP                9 mins               ------------------------   01.25 %
+Zed                8 mins               ------------------------   01.11 %
+Antigravity        3 mins               ------------------------   00.48 %
 
 🖥️ Operating Systems:
-WSL                14 hrs 34 mins       ||||||||||||||||||||||||   100.00 %
+WSL                12 hrs 33 mins       ||||||||||||||||||||||||   100.00 %
 
 🤖 AI Coding Metrics:
-AI Additions:       29 lines (82.86 %)
-Human Additions:    6 lines (17.14 %)
+AI Additions:       183 lines (96.83 %)
+Human Additions:    6 lines (03.17 %)
 
 Top AI Models:
-GPT                35 lines             ||||||||||||||||||||||||   100.00 %
+GPT                249 lines            ||||||||||||||||||||||||   100.00 %
 ```
 
 <!--END_SECTION:wakaweekly-->
@@ -64,7 +64,36 @@ GPT                35 lines             ||||||||||||||||||||||||   100.00 %
 <!--START_SECTION:wakamonthly-->
 
 ```text
-No activity tracked
+From: 13 November 2026 - To: 13 December 2026
+
+Total Time: 111 hrs 57 mins
+
+💻 Languages:
+Other              67 hrs 55 mins       |||||||||---------------   37.76 %
+TypeScript         60 hrs 45 mins       ||||||||----------------   33.77 %
+Markdown           11 hrs 43 mins       ||----------------------   06.52 %
+PHP                10 hrs 23 mins       |-----------------------   05.77 %
+Svelte             9 hrs 17 mins        |-----------------------   05.16 %
+YAML               6 hrs 9 mins         |-----------------------   03.43 %
+
+🛠️ Tools & Editors:
+Zed                164 hrs 11 mins      ||||||||||||||||||||||--   91.28 %
+Antigravity CLI    7 hrs 23 mins        |-----------------------   04.11 %
+Codex Vscode       4 hrs 49 mins        |-----------------------   02.68 %
+Antigravity        2 hrs 44 mins        ------------------------   01.53 %
+Opencode Cli       33 mins              ------------------------   00.31 %
+OMP                9 mins               ------------------------   00.09 %
+
+🖥️ Operating Systems:
+WSL                179 hrs 52 mins      ||||||||||||||||||||||||   100.00 %
+
+🤖 AI Coding Metrics:
+AI Additions:       21,968 lines (96.07 %)
+Human Additions:    899 lines (03.93 %)
+
+Top AI Models:
+GPT                17,369 lines         |||||||||||||||||||-----   79.53 %
+Gemini             4,470 lines          |||||-------------------   20.47 %
 ```
 
 <!--END_SECTION:wakamonthly-->
@@ -77,40 +106,40 @@ No activity tracked
 <!--START_SECTION:wakaalltime-->
 
 ```text
-From: 06 June 2023 - To: 13 December 2026
+From: 06 June 2023 - To: 14 December 2026
 
-Total Time: 2,544 hrs 59 mins
+Total Time: 2,546 hrs 2 mins
 
 💻 Languages:
-Go                 927 hrs 47 mins      ||||||||----------------   33.62 %
-Python             444 hrs 5 mins       ||||--------------------   16.09 %
-Other              215 hrs 4 mins       ||----------------------   07.79 %
-XML                214 hrs 5 mins       ||----------------------   07.76 %
-TypeScript         188 hrs 54 mins      ||----------------------   06.84 %
-Markdown           108 hrs 36 mins      |-----------------------   03.94 %
+Go                 927 hrs 47 mins      ||||||||----------------   33.58 %
+Python             444 hrs 5 mins       ||||--------------------   16.08 %
+Other              216 hrs 33 mins      ||----------------------   07.84 %
+XML                214 hrs 5 mins       ||----------------------   07.75 %
+TypeScript         189 hrs 56 mins      ||----------------------   06.88 %
+Markdown           108 hrs 36 mins      |-----------------------   03.93 %
 
 🛠️ Tools & Editors:
-VS Code            1,793 hrs 52 mins    ||||||||||||||||--------   64.99 %
-Zed                484 hrs 47 mins      ||||--------------------   17.56 %
-Antigravity        271 hrs 24 mins      ||----------------------   09.83 %
-Antigravity CLI    162 hrs 11 mins      |-----------------------   05.88 %
+VS Code            1,793 hrs 52 mins    ||||||||||||||||--------   64.93 %
+Zed                484 hrs 47 mins      ||||--------------------   17.55 %
+Antigravity        271 hrs 25 mins      ||----------------------   09.82 %
+Antigravity CLI    162 hrs 34 mins      |-----------------------   05.88 %
 Cursor             15 hrs 19 mins       ------------------------   00.55 %
 OMP                12 hrs 22 mins       ------------------------   00.45 %
 
 🖥️ Operating Systems:
-WSL                1,778 hrs 40 mins    |||||||||||||||---------   64.44 %
-Linux              976 hrs 42 mins      ||||||||----------------   35.39 %
+WSL                1,781 hrs 12 mins    |||||||||||||||---------   64.48 %
+Linux              976 hrs 42 mins      ||||||||----------------   35.35 %
 Windows            4 hrs 41 mins        ------------------------   00.17 %
 
 🤖 AI Coding Metrics:
-AI Additions:       289,251 lines (34.81 %)
-Human Additions:    541,718 lines (65.19 %)
+AI Additions:       289,405 lines (34.82 %)
+Human Additions:    541,718 lines (65.18 %)
 
 Top AI Models:
-GPT                76,832 lines         ||||||||----------------   35.07 %
-OMP                61,961 lines         |||||||-----------------   28.29 %
-Gemini             35,734 lines         ||||--------------------   16.31 %
-Spark              24,974 lines         |||---------------------   11.40 %
+GPT                77,046 lines         ||||||||----------------   35.14 %
+OMP                61,961 lines         |||||||-----------------   28.26 %
+Gemini             35,734 lines         ||||--------------------   16.30 %
+Spark              24,974 lines         |||---------------------   11.39 %
 ```
 
 <!--END_SECTION:wakaalltime-->
@@ -124,23 +153,23 @@ Spark              24,974 lines         |||---------------------   11.40 %
 ```text
 ⚡ Productivity:
 Consistency:        6 / 7 active days this week
-Daily Average:      26 mins / day (7 Days) • 2 hrs 51 mins / day (All Time)
+Daily Average:      33 mins / day (7 Days) • 2 hrs 50 mins / day (All Time)
 Best Day:           16 hrs 10 mins (2026-11-21)
-Total Coded:        2,544 hrs 59 mins
+Total Coded:        2,546 hrs 2 mins
 
 💻 Top Tools:
-Recent Editors:     Antigravity CLI (50.77%), Codex Vscode (33.15%), Zed (10.81%)
-Primary Platforms:  WSL (64.44%), Linux (35.39%)
+Recent Editors:     Codex Vscode (55.56%), Antigravity CLI (37.20%), Opencode Cli (4.40%)
+Primary Platforms:  WSL (64.48%), Linux (35.35%)
 
 🤖 AI Coding Assistance:
-AI Additions:       289,251 lines (34.81 %)
-Human Additions:    541,718 lines (65.19 %)
+AI Additions:       289,405 lines (34.82 %)
+Human Additions:    541,718 lines (65.18 %)
 
 Top AI Models:
-GPT                76,832 lines         ||||||||----------------   35.07 %
-OMP                61,961 lines         |||||||-----------------   28.29 %
-Gemini             35,734 lines         ||||--------------------   16.31 %
-Spark              24,974 lines         |||---------------------   11.40 %
+GPT                77,046 lines         ||||||||----------------   35.14 %
+OMP                61,961 lines         |||||||-----------------   28.26 %
+Gemini             35,734 lines         ||||--------------------   16.30 %
+Spark              24,974 lines         |||---------------------   11.39 %
 ```
 
 <!--END_SECTION:wakaproductivity-->
@@ -150,13 +179,13 @@ Spark              24,974 lines         |||---------------------   11.40 %
 <!--START_SECTION:wakaheatmap-->
 
 ```text
-08 Dec (Tue)    1 hr 19 mins       ||||||------------------
 09 Dec (Wed)    30 mins            ||----------------------
 10 Dec (Thu)    17 mins            |-----------------------
 11 Dec (Fri)    0 secs             ------------------------
 12 Dec (Sat)    2 hrs 8 mins       |||||||||---------------
 13 Dec (Sun)    5 hrs 46 mins      ||||||||||||||||||||||||
-14 Dec (Mon)    2 hrs 32 mins      |||||||||||-------------
+14 Dec (Mon)    2 hrs 41 mins      |||||||||||-------------
+15 Dec (Tue)    2 hrs 32 mins      |||||||||||-------------
 ```
 
 <!--END_SECTION:wakaheatmap-->
