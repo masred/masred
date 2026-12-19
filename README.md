@@ -23,7 +23,7 @@
 <!--START_SECTION:wakaweekly-->
 
 ```text
-From: 10 December 2026 - To: 17 December 2026
+From: 11 December 2026 - To: 18 December 2026
 
 Total Time: 10 hrs 28 mins
 
@@ -63,36 +63,36 @@ GPT                5,633 lines          ||||||||||||||||||||||||   100.00 %
 <!--START_SECTION:wakamonthly-->
 
 ```text
-From: 16 November 2026 - To: 16 December 2026
+From: 17 November 2026 - To: 17 December 2026
 
-Total Time: 99 hrs 42 mins
+Total Time: 93 hrs 46 mins
 
 💻 Languages:
-Other              64 hrs 45 mins       |||||||||---------------   39.37 %
-TypeScript         54 hrs 7 mins        ||||||||----------------   32.91 %
-Markdown           10 hrs 56 mins       ||----------------------   06.65 %
-PHP                10 hrs 23 mins       ||----------------------   06.31 %
-Svelte             6 hrs 27 mins        |-----------------------   03.93 %
-YAML               4 hrs 43 mins        |-----------------------   02.87 %
+Other              62 hrs 33 mins       ||||||||||--------------   40.02 %
+TypeScript         49 hrs 21 mins       ||||||||----------------   31.57 %
+Markdown           10 hrs 23 mins       ||----------------------   06.65 %
+PHP                10 hrs 23 mins       ||----------------------   06.64 %
+Svelte             6 hrs 32 mins        |-----------------------   04.19 %
+YAML               4 hrs 12 mins        |-----------------------   02.69 %
 
 🛠️ Tools & Editors:
-Zed                139 hrs 45 mins      ||||||||||||||||||||----   84.98 %
-Codex Vscode       14 hrs 13 mins       ||----------------------   08.65 %
-Antigravity CLI    8 hrs 48 mins        |-----------------------   05.36 %
-Antigravity        51 mins              ------------------------   00.53 %
-Opencode Cli       38 mins              ------------------------   00.39 %
+Zed                129 hrs 24 mins      ||||||||||||||||||||----   82.77 %
+Codex Vscode       15 hrs 54 mins       ||----------------------   10.17 %
+Antigravity CLI    9 hrs 21 mins        |-----------------------   05.99 %
+Antigravity        51 mins              ------------------------   00.55 %
+Opencode Cli       38 mins              ------------------------   00.41 %
 OMP                9 mins               ------------------------   00.10 %
 
 🖥️ Operating Systems:
-WSL                164 hrs 28 mins      ||||||||||||||||||||||||   100.00 %
+WSL                156 hrs 20 mins      ||||||||||||||||||||||||   100.00 %
 
 🤖 AI Coding Metrics:
-AI Additions:       25,385 lines (97.53 %)
-Human Additions:    644 lines (02.47 %)
+AI Additions:       24,209 lines (98.49 %)
+Human Additions:    372 lines (01.51 %)
 
 Top AI Models:
-GPT                21,836 lines         |||||||||||||||||||||---   85.79 %
-Gemini             3,617 lines          |||---------------------   14.21 %
+GPT                21,694 lines         |||||||||||||||||||||---   89.36 %
+Gemini             2,583 lines          |||---------------------   10.64 %
 ```
 
 <!--END_SECTION:wakamonthly-->
@@ -105,7 +105,7 @@ Gemini             3,617 lines          |||---------------------   14.21 %
 <!--START_SECTION:wakaalltime-->
 
 ```text
-From: 06 June 2023 - To: 17 December 2026
+From: 06 June 2023 - To: 18 December 2026
 
 Total Time: 2,553 hrs 54 mins
 
@@ -151,7 +151,7 @@ Spark              24,974 lines         |||---------------------   11.12 %
 
 ```text
 ⚡ Productivity:
-Consistency:        6 / 7 active days this week
+Consistency:        5 / 7 active days this week
 Daily Average:      1 hr 44 mins / day (7 Days) • 2 hrs 50 mins / day (All Time)
 Best Day:           16 hrs 10 mins (2026-11-21)
 Total Coded:        2,553 hrs 54 mins
@@ -178,13 +178,13 @@ Spark              24,974 lines         |||---------------------   11.12 %
 <!--START_SECTION:wakaheatmap-->
 
 ```text
-12 Dec (Sat)    2 hrs 8 mins       |||||||||---------------
 13 Dec (Sun)    5 hrs 46 mins      ||||||||||||||||||||||||
 14 Dec (Mon)    2 hrs 41 mins      |||||||||||-------------
 15 Dec (Tue)    5 hrs 17 mins      ||||||||||||||||||||||--
 16 Dec (Wed)    4 hrs 14 mins      ||||||||||||||||||------
 17 Dec (Thu)    2 hrs 13 mins      |||||||||---------------
 18 Dec (Fri)    0 secs             ------------------------
+19 Dec (Sat)    0 secs             ------------------------
 ```
 
 <!--END_SECTION:wakaheatmap-->
